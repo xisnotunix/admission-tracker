@@ -2189,6 +2189,177 @@
         "added_total": 3,
         "removed_total": 2
       }
+    },
+    {
+      "id": "2026-11-28-001",
+      "created": "2026-11-28T14:49:46+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Application for the 2027/28 academic year",
+          "will open soon.",
+          "DISCOVER"
+        ],
+        "removed": [
+          "Application is closed for the 2026/27 academic year.",
+          "APPLY"
+        ],
+        "added_total": 3,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-11-28-002",
+      "created": "2026-11-28T14:50:49+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Gyeonggi University of Science and Technology",
+          "aSSIST University",
+          "16",
+          "5",
+          "9",
+          "28",
+          "9",
+          "11"
+        ],
+        "removed": [
+          "GYEONGSANG NATIONAL UNIVERSITY",
+          "SAHMYOOK HEALTH UNIVERSITY",
+          "Ajou University",
+          "INJE UNIVERSITY",
+          "14",
+          "4",
+          "8",
+          "26",
+          "5",
+          "10"
+        ],
+        "added_total": 8,
+        "removed_total": 10
+      }
+    },
+    {
+      "id": "2026-11-28-003",
+      "created": "2026-11-28T14:51:54+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Alert:",
+          "Thanksgiving Office Closure",
+          "The Admissions & Financial Aid Office will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. We will reopen with normal business hours on Monday, November 30.",
+          "Last Updated: November 24, 5:16pm",
+          "Close",
+          "Alert",
+          "Open Alert:",
+          "Thanksgiving Office Closure"
+        ],
+        "removed": [],
+        "added_total": 8,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-11-28-004",
+      "created": "2026-11-28T14:54:15+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-aid",
+      "source_url": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Alert:",
+          "Thanksgiving Office Closure",
+          "The Admissions & Financial Aid Office will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. We will reopen with normal business hours on Monday, November 30.",
+          "Last Updated: November 24, 5:16pm",
+          "Close",
+          "Alert",
+          "Open Alert:",
+          "Thanksgiving Office Closure"
+        ],
+        "removed": [],
+        "added_total": 8,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-11-28-005",
+      "created": "2026-11-28T14:56:16+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Please note:",
+          "The Admissions Office will be closed on Thursday, November 26 and Friday, November 27, and the MIT Welcome Center will be closed November 25–29 for Thanksgiving Break."
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-11-28-006",
+      "created": "2026-11-28T14:58:16+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-aid",
+      "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Please note:",
+          "Student Financial Services will be closed on Thursday, November 26 and Friday, November 27 for Thanksgiving Break."
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-11-28-007",
+      "created": "2026-11-28T15:04:34+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "sat-dates",
+      "source_url": "https://satsuite.collegeboard.org/sat/dates-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "We have temporarily disabled new account creation in response to suspicious activity. Visit our",
+          "security incident page",
+          "to learn more."
+        ],
+        "removed": [
+          "Most scores from the November 7th SAT are now available. Visit your online score report to learn more and access new Tailored Practice.",
+          "View your scores.",
+          "Register"
+        ],
+        "added_total": 3,
+        "removed_total": 3
+      }
     }
   ]
 }
