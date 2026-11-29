@@ -2360,6 +2360,52 @@
         "added_total": 3,
         "removed_total": 3
       }
+    },
+    {
+      "id": "2026-11-29-001",
+      "created": "2026-11-29T14:48:27+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "17",
+          "6",
+          "3",
+          "24"
+        ],
+        "removed": [
+          "16",
+          "5",
+          "2",
+          "23"
+        ],
+        "added_total": 4,
+        "removed_total": 4
+      }
+    },
+    {
+      "id": "2026-11-29-002",
+      "created": "2026-11-29T15:05:23+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "sat-dates",
+      "source_url": "https://satsuite.collegeboard.org/sat/dates-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "We have temporarily disabled new account creation in response to unauthorized activity. Visit our"
+        ],
+        "removed": [
+          "We have temporarily disabled new account creation in response to suspicious activity. Visit our"
+        ],
+        "added_total": 1,
+        "removed_total": 1
+      }
     }
   ]
 }
