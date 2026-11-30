@@ -58,17 +58,11 @@ Search
 Search History
 Trending Searches
 Last 1 Week
-Previous
-Next
-Pause
-Play
-Close
-Don't show this popup again today.
-STUDY IN KOREA Education Fair with Admission Webinar
-2026.11.18.~2026.11.29.
+STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
+2026.11.18.~2026.12.6.
 Web Tour
-STUDY IN KOREA Education Fair with Admission Webinar
-2026.11.18.~2026.11.29.
+STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
+2026.11.18.~2026.12.6.
 Web Tour
 Study in Korea Online Exhibition
 Web Tour
@@ -131,10 +125,10 @@ For Those Who Have Completed Their Studies in Korea
 Online Education Fair
 Special
 Online Education Fair
-STUDY IN KOREA Education Fair with Admission Webinar
+STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
 Education Fair
-STUDY IN KOREA Education Fair with Admission Webinar
-2026-11-18 ~ 2026-11-29
+STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
+2026-11-18 ~ 2026-12-06
 Application for University
 View more
 Gyeonggi University of Science and Technology
@@ -142,14 +136,12 @@ KWANGWOON UNIVERSITY
 KOREA NAZARENE UNIVERSITY
 DGIST (Daegu Gyeongbuk Institute of Science and Technology​)
 DAEJIN UNIVERSITY
-DONG-EUI UNIVERSITY
 MOKWON UNIVERSITY
 PAI CHAI UNIVERSITY
-BUSAN UNIVERSITY OF FOREIGN STUDIES
 aSSIST University
 Ulsan National Institute of Science and Technology (UNIST)
-CHA UNIVERSITY
 CHANGWON NATIONAL UNIVERSITY
+SEOUL INSTITUTE OF THE ARTS
 Bachelor`s
 1
 Univ.
@@ -262,15 +254,15 @@ View All Social Media
 Thailand
 2026 태국 유학생 체육대회 개최
 2026-11-14
-17
+19
 Philippines
 Celebrating Community: PIKO 2026 Summer General Assembly
 2026-11-10
-6
+7
 Democratic Republic of the Congo
 Congolese community in Korea elects new leadership
 2026-11-08
-9
+10
 Peru
 ASAPEC Organizes Career Seminar for Foreign Students and Professionals
 2026-10-28
@@ -286,7 +278,7 @@ ASAPEC Promotes Peruvian Culture at Omok Park Autumn Cultural Festival
 Peru
 ASAPEC Participates in IWIK 2026 Diplomacy and International Law
 2026-10-28
-3
+4
 India
 ISRK @ Konnected – Advancing Global Partnerships Forum
 2026-10-26

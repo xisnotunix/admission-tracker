@@ -2406,6 +2406,230 @@
         "added_total": 1,
         "removed_total": 1
       }
+    },
+    {
+      "id": "2026-11-30-001",
+      "created": "2026-11-30T17:50:15+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "2"
+        ],
+        "removed": [
+          "1"
+        ],
+        "added_total": 1,
+        "removed_total": 1
+      }
+    },
+    {
+      "id": "2026-11-30-002",
+      "created": "2026-11-30T17:53:11+00:00",
+      "kind": "field",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-apply",
+      "source_url": "https://stipendiumhungaricum.hu/apply/",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Онлайн-анкета на английском с фото, мотивационное письмо (от 1 стр., Times New Roman 12), языковой сертификат, аттестат и табель с переводом, паспорт (или ID-карта), согласие в системе. Медсправка — только стипендиатам, везут в Венгрию."
+      },
+      "new": {
+        "value": "Обязательная медицинская справка",
+        "quote": "Click here to download the mandatory medical certificate form.",
+        "source_url": "https://stipendiumhungaricum.hu/apply/"
+      },
+      "quote": "Click here to download the mandatory medical certificate form.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-11-30-003",
+      "created": "2026-11-30T17:55:45+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)",
+          "2026.11.18.~2026.12.6.",
+          "STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)",
+          "2026.11.18.~2026.12.6.",
+          "STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)",
+          "STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)",
+          "2026-11-18 ~ 2026-12-06",
+          "SEOUL INSTITUTE OF THE ARTS",
+          "19",
+          "7",
+          "10",
+          "4"
+        ],
+        "removed": [
+          "Previous",
+          "Next",
+          "Pause",
+          "Play",
+          "Close",
+          "Don't show this popup again today.",
+          "STUDY IN KOREA Education Fair with Admission Webinar",
+          "2026.11.18.~2026.11.29.",
+          "STUDY IN KOREA Education Fair with Admission Webinar",
+          "2026.11.18.~2026.11.29.",
+          "STUDY IN KOREA Education Fair with Admission Webinar",
+          "STUDY IN KOREA Education Fair with Admission Webinar"
+        ],
+        "added_total": 12,
+        "removed_total": 20
+      }
+    },
+    {
+      "id": "2026-11-30-004",
+      "created": "2026-11-30T17:56:27+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [],
+        "removed": [
+          "Alert:",
+          "Thanksgiving Office Closure",
+          "The Admissions & Financial Aid Office will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. We will reopen with normal business hours on Monday, November 30.",
+          "Last Updated: November 24, 5:16pm",
+          "Close",
+          "Alert",
+          "Open Alert:",
+          "Thanksgiving Office Closure"
+        ],
+        "added_total": 0,
+        "removed_total": 8
+      }
+    },
+    {
+      "id": "2026-11-30-005",
+      "created": "2026-11-30T17:56:27+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.exams",
+      "old": {
+        "value": "SAT или ACT обязательны."
+      },
+      "new": {
+        "value": "SAT или ACT (при их недоступности — AP, IB, A-Level или национальные выпускные экзамены)",
+        "quote": "SAT or ACT - Harvard requires the submission of standardized testing",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "SAT or ACT - Harvard requires the submission of standardized testing",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-11-30-006",
+      "created": "2026-11-30T17:56:27+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Common App + Harvard supplement, рекомендации, school report, тесты."
+      },
+      "new": {
+        "value": "Common Application (с эссе и списком активностей), вопросы Гарварда, сбор $95, школьный отчет с транскриптом, 2 рекомендации учителей, полугодовой отчет",
+        "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)\nMidyear School Report (after your first semester grades)",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)\nMidyear School Report (after your first semester grades)",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-11-30-007",
+      "created": "2026-11-30T17:57:27+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-aid",
+      "source_url": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [],
+        "removed": [
+          "Alert:",
+          "Thanksgiving Office Closure",
+          "The Admissions & Financial Aid Office will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. We will reopen with normal business hours on Monday, November 30.",
+          "Last Updated: November 24, 5:16pm",
+          "Close",
+          "Alert",
+          "Open Alert:",
+          "Thanksgiving Office Closure"
+        ],
+        "added_total": 0,
+        "removed_total": 8
+      }
+    },
+    {
+      "id": "2026-11-30-008",
+      "created": "2026-11-30T17:58:38+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "*Please note:",
+          "Due to ongoing College Board system outages, the MIT financial aid deadline is being extended for anyone affected until the situation is resolved. This will not impact your financial aid offer. For mo",
+          "College Board’s information page",
+          ".",
+          "*"
+        ],
+        "removed": [
+          "Please note:",
+          "The Admissions Office will be closed on Thursday, November 26 and Friday, November 27, and the MIT Welcome Center will be closed November 25–29 for Thanksgiving Break."
+        ],
+        "added_total": 5,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-11-30-009",
+      "created": "2026-11-30T18:01:12+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-aid",
+      "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "*Please note:",
+          "Due to ongoing College Board system outages, the MIT financial aid deadline is being extended for anyone affected until the situation is resolved. This will not impact your financial aid offer. For mo",
+          "College Board’s information page",
+          ".",
+          "*",
+          "Extended"
+        ],
+        "removed": [
+          "Please note:",
+          "Student Financial Services will be closed on Thursday, November 26 and Friday, November 27 for Thanksgiving Break.",
+          "November 30"
+        ],
+        "added_total": 6,
+        "removed_total": 3
+      }
     }
   ]
 }
