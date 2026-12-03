@@ -58,6 +58,12 @@ Search
 Search History
 Trending Searches
 Last 1 Week
+Previous
+Next
+Pause
+Play
+Close
+Don't show this popup again today.
 STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
 2026.11.18.~2026.12.6.
 Web Tour
@@ -140,7 +146,7 @@ MOKWON UNIVERSITY
 PAI CHAI UNIVERSITY
 aSSIST University
 Ulsan National Institute of Science and Technology (UNIST)
-CHANGWON NATIONAL UNIVERSITY
+INCHEON NATIONAL UNIVERSITY
 SEOUL INSTITUTE OF THE ARTS
 Bachelor`s
 1
@@ -258,7 +264,7 @@ Thailand
 Philippines
 Celebrating Community: PIKO 2026 Summer General Assembly
 2026-11-10
-8
+9
 Democratic Republic of the Congo
 Congolese community in Korea elects new leadership
 2026-11-08
@@ -266,7 +272,7 @@ Congolese community in Korea elects new leadership
 Peru
 ASAPEC Organizes Career Seminar for Foreign Students and Professionals
 2026-10-28
-29
+30
 Peru
 ASAPEC Participates in the Global Career Fast-Track Seminar
 2026-10-28

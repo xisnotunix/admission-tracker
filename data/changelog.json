@@ -2848,6 +2848,56 @@
         "added_total": 13,
         "removed_total": 17
       }
+    },
+    {
+      "id": "2026-12-03-001",
+      "created": "2026-12-03T05:59:19+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-apply",
+      "source_url": "https://stipendiumhungaricum.hu/apply/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Submitting application: to TPF and to Sending partner"
+        ],
+        "removed": [
+          "Submitting application: to TPF and to Sendiong partner"
+        ],
+        "added_total": 1,
+        "removed_total": 1
+      }
+    },
+    {
+      "id": "2026-12-03-002",
+      "created": "2026-12-03T06:02:20+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Previous",
+          "Next",
+          "Pause",
+          "Play",
+          "Close",
+          "Don't show this popup again today.",
+          "INCHEON NATIONAL UNIVERSITY",
+          "9",
+          "30"
+        ],
+        "removed": [
+          "CHANGWON NATIONAL UNIVERSITY",
+          "8",
+          "29"
+        ],
+        "added_total": 9,
+        "removed_total": 3
+      }
     }
   ]
 }
