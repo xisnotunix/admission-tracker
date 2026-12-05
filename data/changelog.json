@@ -2943,6 +2943,58 @@
         "added_total": 5,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-05-001",
+      "created": "2026-12-05T14:59:44+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "21",
+          "10",
+          "31",
+          "8",
+          "5",
+          "7",
+          "27"
+        ],
+        "removed": [
+          "20",
+          "9",
+          "30",
+          "7",
+          "4",
+          "6",
+          "26"
+        ],
+        "added_total": 7,
+        "removed_total": 7
+      }
+    },
+    {
+      "id": "2026-12-05-002",
+      "created": "2026-12-05T15:01:18+00:00",
+      "kind": "page",
+      "program_id": "dartmouth",
+      "source_id": "dartmouth-apply",
+      "source_url": "https://admissions.dartmouth.edu/apply-dartmouth",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Late February/Early March"
+        ],
+        "removed": [
+          "February"
+        ],
+        "added_total": 1,
+        "removed_total": 1
+      }
     }
   ]
 }
