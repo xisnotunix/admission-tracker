@@ -64,14 +64,9 @@ Pause
 Play
 Close
 Don't show this popup again today.
-STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
-2026.11.18.~2026.12.6.
-Web Tour
-STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
-2026.11.18.~2026.12.6.
-Web Tour
-Study in Korea Online Exhibition
-Web Tour
+Study in Korea,
+Discover your full potential
+"Unlock your full potential through studying in Korea!"
 Interested in studying in Korea?
 Explore the best study options for you.
 Universities
@@ -129,12 +124,8 @@ For Those Considering Studying in Korea
 For Current International Students in Korea
 For Those Who Have Completed Their Studies in Korea
 Online Education Fair
-Special
 Online Education Fair
-STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
-Education Fair
-STUDY IN KOREA Education Fair with Admission Webinar(Replay Period)
-2026-11-18 ~ 2026-12-06
+Online Education Fair
 Application for University
 View more
 Gyeonggi University of Science and Technology
@@ -148,6 +139,7 @@ PAI CHAI UNIVERSITY
 aSSIST University
 Ulsan National Institute of Science and Technology (UNIST)
 INCHEON NATIONAL UNIVERSITY
+CHA UNIVERSITY
 SEOUL INSTITUTE OF THE ARTS
 Bachelor`s
 1
@@ -265,7 +257,7 @@ Thailand
 Philippines
 Celebrating Community: PIKO 2026 Summer General Assembly
 2026-11-10
-10
+13
 Democratic Republic of the Congo
 Congolese community in Korea elects new leadership
 2026-11-08
@@ -281,7 +273,7 @@ ASAPEC Participates in the Global Career Fast-Track Seminar
 Peru
 ASAPEC Promotes Peruvian Culture at Omok Park Autumn Cultural Festival
 2026-10-28
-5
+6
 Peru
 ASAPEC Participates in IWIK 2026 Diplomacy and International Law
 2026-10-28
@@ -289,7 +281,7 @@ ASAPEC Participates in IWIK 2026 Diplomacy and International Law
 India
 ISRK @ Konnected – Advancing Global Partnerships Forum
 2026-10-26
-11
+12
 Philippines
 PIKO at the ASEAN Youth Leadership & Cultural Exchange Camp 2026
 2026-10-19
