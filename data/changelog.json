@@ -3079,6 +3079,31 @@
         "added_total": 0,
         "removed_total": 5
       }
+    },
+    {
+      "id": "2026-12-08-001",
+      "created": "2026-12-08T17:31:01+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "24",
+          "14",
+          "15"
+        ],
+        "removed": [
+          "Gyeonggi University of Science and Technology",
+          "22",
+          "13",
+          "11"
+        ],
+        "added_total": 3,
+        "removed_total": 4
+      }
     }
   ]
 }
