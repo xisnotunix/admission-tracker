@@ -3104,6 +3104,77 @@
         "added_total": 3,
         "removed_total": 4
       }
+    },
+    {
+      "id": "2026-12-09-001",
+      "created": "2026-12-09T19:45:20+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "16",
+          "9",
+          "7"
+        ],
+        "removed": [
+          "15",
+          "8",
+          "6"
+        ],
+        "added_total": 3,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-09-002",
+      "created": "2026-12-09T19:47:23+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-aid",
+      "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Please note:",
+          "We are aware of the",
+          "continued outage of the CSS Profile and IDOC",
+          ". Please rest assured that we will not penalize anyone for a late financial aid application, so there’s no need to request an extension. If you haven’t yet completed your application, we invite you to"
+        ],
+        "removed": [
+          "*Please note:",
+          "Due to ongoing College Board system outages, the MIT financial aid deadline is being extended for anyone affected until the situation is resolved. This will not impact your financial aid offer. For mo",
+          "College Board’s information page",
+          ".",
+          "*"
+        ],
+        "added_total": 4,
+        "removed_total": 5
+      }
+    },
+    {
+      "id": "2026-12-09-003",
+      "created": "2026-12-09T19:47:23+00:00",
+      "kind": "field",
+      "program_id": "mit",
+      "source_id": "mit-aid",
+      "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Собственная анкета MIT (не Common App): эссе, активности, 2 рекомендации, тесты."
+      },
+      "new": {
+        "value": "CSS Profile и налоговые декларации родителей или подтверждение доходов через IDOC",
+        "quote": "all students must submit the CSS Profile and parental tax returns or income documentation through IDOC",
+        "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements"
+      },
+      "quote": "all students must submit the CSS Profile and parental tax returns or income documentation through IDOC",
+      "status": "pending",
+      "resolved": null
     }
   ]
 }
