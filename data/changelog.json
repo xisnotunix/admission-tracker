@@ -3268,6 +3268,75 @@
         "added_total": 1,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-11-001",
+      "created": "2026-12-11T22:40:36+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Call for Applications for the 2027/28 academic year",
+          "is now available.",
+          "START PREPARING TODAY"
+        ],
+        "removed": [
+          "Application for the 2027/28 academic year",
+          "will open soon.",
+          "DISCOVER"
+        ],
+        "added_total": 3,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-11-002",
+      "created": "2026-12-11T22:41:16+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "0",
+          "3",
+          "8",
+          "28"
+        ],
+        "removed": [
+          "1",
+          "2",
+          "7",
+          "27"
+        ],
+        "added_total": 4,
+        "removed_total": 4
+      }
+    },
+    {
+      "id": "2026-12-11-003",
+      "created": "2026-12-11T22:41:57+00:00",
+      "kind": "page",
+      "program_id": "nyuad",
+      "source_id": "nyuad-aid",
+      "source_url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid.html",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "The CSS Profile application is currently disabled after a security incident impacting College Board products. We anticipate the application will be restored in time for Early Decision II and Regular D",
+          "College Board Security Updates"
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
     }
   ]
 }
