@@ -3373,6 +3373,26 @@
         "added_total": 9,
         "removed_total": 9
       }
+    },
+    {
+      "id": "2026-12-13-001",
+      "created": "2026-12-13T20:38:33+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "11"
+        ],
+        "removed": [
+          "9"
+        ],
+        "added_total": 1,
+        "removed_total": 1
+      }
     }
   ]
 }
