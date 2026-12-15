@@ -5,7 +5,9 @@ See the call for applications for further information. Click on the
 CALL FOR APPLICATIONS – BA/BSC, MA/MSC
 or
 CALL FOR APPLICATIONS – DOCTORAL
-buttons. If you are already familiar with the site, click on the APPLY HERE button, which will take you directly to the online registration interface. If you are not familiar with the site, we recommend that you read the content of the page first.
+buttons. If you are already familiar with the site, click on the
+APPLY
+button, which will take you directly to the online registration interface. If you are not familiar with the site, we recommend that you read the content of the page first.
 APPLY
 Call for Applications & Documents
 CALL FOR APPLICATIONS – BA/BSC, MA/MSC
@@ -21,21 +23,19 @@ DOCUMENTS FOR PHD APPLICANTS
 ONLY FOR ART APPLICANTS
 APPLY
 Application timeline
-2026-01-15
+2027-01-15
 Submitting application: to TPF and to Sending partner
-2026-02-28
+2027-02-28
 First selection point: technical check and nomination process
-2026-03-15
+2027-03-15
 Statement of the Supervisor (if required by the proposed Doctoral School)
-2026-05-23
+2027-05-31
 Second selection point: institutional admission procedure
-2026-06-30
+2027-07-15
 Notification about selection results
-2026-08-15
+2027-08-31
 Visa application process
-2026-09-15
-Submitting recommendation letter (for self-financed students only)
-2026-09-30
+2027-09-30
 Arrival in Hungary
 Useful Documents
 Dos and don’ts
@@ -173,7 +173,7 @@ No, it is not possible to edit your priorities in your online application. You c
 But, you can upload your missing documents that you did not have before the application deadline.
 I am already studying at a Hungarian university as a self funded student. Can I apply for the Stipendium Hungaricum programme?
 Yes, in principle, but those applicants who are registered self-financed / fee-paying students of a Hungarian higher education institution at the time of the application deadline AND who are now applying for the same study level are only eligible to apply for the Stipendium Hungaricum programme if
-they are recommended by their Hungarian host universities where they are studying at the time of application, AND
+they are applying to their Hungarian host university where they are studying at the time of application, AND their application is accepted by this host university AND
 if their cumulative, corrected sum average (“összesített korrigált kreditindex”) is higher than the students’ average performance at the particular study programme (“szakátlag”).
 Can applicants bring their family?
 Applicants and scholarship holders should always contact the competent authority on this matter. The competent authority is the National Directorate-General for Aliens Policing at
@@ -184,10 +184,10 @@ REQUIRED DOCUMENTS
 Do applicants need valid passport for the application?
 You can start and submit your application without a passport. Instead of the passport copy, you can upload the scanned copy of your national ID card and upload a signed declaration in which you state that you will obtain and upload your valid passport before 1 August.
 Later though, if you are awarded with the scholarship, you will definitely need a valid passport in order to be able to enter Hungary.
-What does the medical document have to contain?
+What does the medical certificate have to contain?
 Based on Act CCIV of 2011 on National Higher Education related to medical examinations of students from abroad,
 all awardees are required to obtain a medical certificate
-of satisfactory health condition, which they must present during the compulsory medical examination in Hungary along with the attachments.
+of satisfactory health condition, which they must present during the medical examination in Hungary along with the attachments.
 Please find the
 mandatory template of the medical certificate
 which needs to be issued and signed by a physician on the link below:

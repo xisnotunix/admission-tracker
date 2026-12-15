@@ -3393,6 +3393,305 @@
         "added_total": 1,
         "removed_total": 1
       }
+    },
+    {
+      "id": "2026-12-14-001",
+      "created": "2026-12-14T23:56:28+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-apply",
+      "source_url": "https://stipendiumhungaricum.hu/apply/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "buttons. If you are already familiar with the site, click on the",
+          "APPLY",
+          "button, which will take you directly to the online registration interface. If you are not familiar with the site, we recommend that you read the content of the page first.",
+          "2027-01-15",
+          "2027-02-28",
+          "2027-03-15",
+          "2027-05-31",
+          "2027-07-15",
+          "2027-08-31",
+          "2027-09-30",
+          "they are applying to their Hungarian host university where they are studying at the time of application, AND their application is accepted by this host university AND",
+          "What does the medical certificate have to contain?"
+        ],
+        "removed": [
+          "buttons. If you are already familiar with the site, click on the APPLY HERE button, which will take you directly to the online registration interface. If you are not familiar with the site, we recomme",
+          "2026-01-15",
+          "2026-02-28",
+          "2026-03-15",
+          "2026-05-23",
+          "2026-06-30",
+          "2026-08-15",
+          "2026-09-15",
+          "Submitting recommendation letter (for self-financed students only)",
+          "2026-09-30",
+          "they are recommended by their Hungarian host universities where they are studying at the time of application, AND",
+          "What does the medical document have to contain?"
+        ],
+        "added_total": 13,
+        "removed_total": 13
+      }
+    },
+    {
+      "id": "2026-12-14-002",
+      "created": "2026-12-14T23:56:28+00:00",
+      "kind": "field",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-apply",
+      "source_url": "https://stipendiumhungaricum.hu/apply/",
+      "field": "deadline",
+      "old": {
+        "date": "2027-01-15",
+        "time": "14:00",
+        "timezone": "Europe/Budapest",
+        "status": "expected"
+      },
+      "new": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "timezone_raw": null,
+        "quote": "2027-01-15\nSubmitting application: to TPF and to Sending partner",
+        "source_url": "https://stipendiumhungaricum.hu/apply/"
+      },
+      "quote": "2027-01-15\nSubmitting application: to TPF and to Sending partner",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-14-003",
+      "created": "2026-12-14T23:56:28+00:00",
+      "kind": "field",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-apply",
+      "source_url": "https://stipendiumhungaricum.hu/apply/",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Онлайн-анкета на английском с фото, мотивационное письмо (от 1 стр., Times New Roman 12), языковой сертификат, аттестат и табель с переводом, паспорт (или ID-карта), согласие в системе. Медсправка — только стипендиатам, везут в Венгрию."
+      },
+      "new": {
+        "value": "Обязательная медицинская справка",
+        "quote": "Medical certificate\nClick here to download the mandatory medical certificate form.",
+        "source_url": "https://stipendiumhungaricum.hu/apply/"
+      },
+      "quote": "Medical certificate\nClick here to download the mandatory medical certificate form.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-14-004",
+      "created": "2026-12-14T23:57:26+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Application is open for the 2027/28 academic year",
+          "!"
+        ],
+        "removed": [
+          "Application is closed for the 2026/27 academic year."
+        ],
+        "added_total": 2,
+        "removed_total": 1
+      }
+    },
+    {
+      "id": "2026-12-14-005",
+      "created": "2026-12-14T23:58:30+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "DONG-EUI UNIVERSITY",
+          "13",
+          "29"
+        ],
+        "removed": [
+          "11",
+          "28"
+        ],
+        "added_total": 3,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-14-006",
+      "created": "2026-12-14T23:58:57+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Alert:",
+          "Early Action Admission Decisions",
+          "Restrictive Early Action admission decisions will be released no earlier than 7 PM EST on Thursday, December 17 in the Applicant Portal.",
+          "Last Updated: December 14, 12:00pm",
+          "Close",
+          "Alert",
+          "Open Alert:",
+          "Early Action Admission Decisions"
+        ],
+        "removed": [],
+        "added_total": 8,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-14-007",
+      "created": "2026-12-14T23:58:57+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.exams",
+      "old": {
+        "value": "SAT или ACT обязательны."
+      },
+      "new": {
+        "value": "SAT или ACT (в исключительных случаях при их недоступности — результаты AP, IB, A-Level или национальных выпускных экзаменов)",
+        "quote": "SAT or ACT - In exceptional cases when those tests are not accessible, one of the following can meet the requirement:",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "SAT or ACT - In exceptional cases when those tests are not accessible, one of the following can meet the requirement:",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-14-008",
+      "created": "2026-12-14T23:58:57+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Common App + Harvard supplement, рекомендации, school report, тесты."
+      },
+      "new": {
+        "value": "Common Application (с эссе и вопросами Harvard College), школьный отчет и транскрипт, 2 рекомендации от учителей, промежуточный отчет",
+        "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-15-001",
+      "created": "2026-12-15T00:00:17+00:00",
+      "kind": "page",
+      "program_id": "yale",
+      "source_id": "yale-deadlines",
+      "source_url": "https://admissions.yale.edu/application-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Early Action Admissions Decisions",
+          "Admissions decisions for early-action applicants will be available on the Applicant Status Portal at 5pm ET Monday, December 14.",
+          "Applicant Status Portal",
+          "Close alert"
+        ],
+        "removed": [],
+        "added_total": 4,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-15-002",
+      "created": "2026-12-15T00:00:17+00:00",
+      "kind": "field",
+      "program_id": "yale",
+      "source_id": "yale-deadlines",
+      "source_url": "https://admissions.yale.edu/application-deadlines",
+      "field": "requirements.exams",
+      "old": {
+        "value": "SAT или ACT обязательны."
+      },
+      "new": {
+        "value": "Баллы ACT или SAT",
+        "quote": "First-year and transfer applicants must include scores from the ACT or SAT when applying.",
+        "source_url": "https://admissions.yale.edu/application-deadlines"
+      },
+      "quote": "First-year and transfer applicants must include scores from the ACT or SAT when applying.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-15-003",
+      "created": "2026-12-15T00:01:26+00:00",
+      "kind": "page",
+      "program_id": "yale",
+      "source_id": "yale-international",
+      "source_url": "https://admissions.yale.edu/applying-yale-international-student",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Early Action Admissions Decisions",
+          "Admissions decisions for early-action applicants will be available on the Applicant Status Portal at 5pm ET Monday, December 14.",
+          "Applicant Status Portal",
+          "Close alert"
+        ],
+        "removed": [],
+        "added_total": 4,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-15-004",
+      "created": "2026-12-15T00:01:26+00:00",
+      "kind": "field",
+      "program_id": "yale",
+      "source_id": "yale-international",
+      "source_url": "https://admissions.yale.edu/applying-yale-international-student",
+      "field": "requirements.language",
+      "old": {
+        "value": "TOEFL/IELTS и др., если меньше 2 лет учились на английском."
+      },
+      "new": {
+        "value": "Тест по английскому языку (TOEFL, IELTS, Cambridge, DET или InitialView) обязателен, если обучение на английском длилось менее двух лет",
+        "quote": "are required to submit results from any of the proficiency tests below.\nLearn more about standardized testing.\nTOEFL\nIELTS\nCambridge English Qualifications\nDET\nInitialView",
+        "source_url": "https://admissions.yale.edu/applying-yale-international-student"
+      },
+      "quote": "are required to submit results from any of the proficiency tests below.\nLearn more about standardized testing.\nTOEFL\nIELTS\nCambridge English Qualifications\nDET\nInitialView",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-15-005",
+      "created": "2026-12-15T00:01:26+00:00",
+      "kind": "field",
+      "program_id": "yale",
+      "source_id": "yale-international",
+      "source_url": "https://admissions.yale.edu/applying-yale-international-student",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Рекомендации, school report с табелем, тесты."
+      },
+      "new": {
+        "value": "Все материалы заявки, включая транскрипты и рекомендации, должны быть на английском языке либо с заверенным переводом",
+        "quote": "If any of your documents, including transcripts and letters of recommendation, are in a language other than English, they must be accompanied by a certified translation.",
+        "source_url": "https://admissions.yale.edu/applying-yale-international-student"
+      },
+      "quote": "If any of your documents, including transcripts and letters of recommendation, are in a language other than English, they must be accompanied by a certified translation.",
+      "status": "pending",
+      "resolved": null
     }
   ]
 }
