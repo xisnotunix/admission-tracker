@@ -3692,6 +3692,154 @@
       "quote": "If any of your documents, including transcripts and letters of recommendation, are in a language other than English, they must be accompanied by a certified translation.",
       "status": "pending",
       "resolved": null
+    },
+    {
+      "id": "2026-12-16-001",
+      "created": "2026-12-16T01:45:00+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Applications are now open for the 2027/28 Stipendium Hungaricum Scholarship Programme.",
+          "APPLY NOW"
+        ],
+        "removed": [
+          "Call for Applications for the 2027/28 academic year",
+          "is now available.",
+          "START PREPARING TODAY"
+        ],
+        "added_total": 2,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-16-002",
+      "created": "2026-12-16T01:45:11+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-portal",
+      "source_url": "https://apply.stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Stipendium Hungaricum application system is open!",
+          "15 Dec 2026",
+          "We are pleased to inform you that application for the Stipendium Hungaricum Scholarship Programme for the 2027/2028 academic year has started!",
+          "Read more..."
+        ],
+        "removed": [],
+        "added_total": 4,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-16-003",
+      "created": "2026-12-16T01:45:24+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "GYEONGSANG NATIONAL UNIVERSITY",
+          "21"
+        ],
+        "removed": [
+          "PAI CHAI UNIVERSITY",
+          "20"
+        ],
+        "added_total": 2,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-16-004",
+      "created": "2026-12-16T01:45:41+00:00",
+      "kind": "page",
+      "program_id": "yale",
+      "source_id": "yale-deadlines",
+      "source_url": "https://admissions.yale.edu/application-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [],
+        "removed": [
+          "Early Action Admissions Decisions",
+          "Admissions decisions for early-action applicants will be available on the Applicant Status Portal at 5pm ET Monday, December 14.",
+          "Applicant Status Portal",
+          "Close alert"
+        ],
+        "added_total": 0,
+        "removed_total": 4
+      }
+    },
+    {
+      "id": "2026-12-16-005",
+      "created": "2026-12-16T01:46:08+00:00",
+      "kind": "page",
+      "program_id": "yale",
+      "source_id": "yale-international",
+      "source_url": "https://admissions.yale.edu/applying-yale-international-student",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [],
+        "removed": [
+          "Early Action Admissions Decisions",
+          "Admissions decisions for early-action applicants will be available on the Applicant Status Portal at 5pm ET Monday, December 14.",
+          "Applicant Status Portal",
+          "Close alert"
+        ],
+        "added_total": 0,
+        "removed_total": 4
+      }
+    },
+    {
+      "id": "2026-12-16-006",
+      "created": "2026-12-16T01:46:08+00:00",
+      "kind": "field",
+      "program_id": "yale",
+      "source_id": "yale-international",
+      "source_url": "https://admissions.yale.edu/applying-yale-international-student",
+      "field": "requirements.language",
+      "old": {
+        "value": "TOEFL/IELTS и др., если меньше 2 лет учились на английском."
+      },
+      "new": {
+        "value": "Тест на знание английского языка (TOEFL, IELTS, Cambridge, DET), если обучение в средней школе на английском длилось менее 2 лет",
+        "quote": "N\non-native English-speakers who have not taken at least two years of secondary education where English is the medium of instruction are required to submit results from any of the proficiency tests below.",
+        "source_url": "https://admissions.yale.edu/applying-yale-international-student"
+      },
+      "quote": "N\non-native English-speakers who have not taken at least two years of secondary education where English is the medium of instruction are required to submit results from any of the proficiency tests below.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-16-007",
+      "created": "2026-12-16T01:46:08+00:00",
+      "kind": "field",
+      "program_id": "yale",
+      "source_id": "yale-international",
+      "source_url": "https://admissions.yale.edu/applying-yale-international-student",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Рекомендации, school report с табелем, тесты."
+      },
+      "new": {
+        "value": "Все документы не на английском языке (включая табели и рекомендации) должны сопровождаться сертифицированным переводом",
+        "quote": "If any of your documents, including transcripts and letters of recommendation, are in a language other than English, they must be accompanied by a certified translation.",
+        "source_url": "https://admissions.yale.edu/applying-yale-international-student"
+      },
+      "quote": "If any of your documents, including transcripts and letters of recommendation, are in a language other than English, they must be accompanied by a certified translation.",
+      "status": "pending",
+      "resolved": null
     }
   ]
 }
