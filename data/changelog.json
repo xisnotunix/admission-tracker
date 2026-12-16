@@ -3840,6 +3840,47 @@
       "quote": "If any of your documents, including transcripts and letters of recommendation, are in a language other than English, they must be accompanied by a certified translation.",
       "status": "pending",
       "resolved": null
+    },
+    {
+      "id": "2026-12-16-008",
+      "created": "2026-12-16T16:29:39+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Stipendium Hungaricum Excellence Awards Gala 2026",
+          "EXPLORE"
+        ],
+        "removed": [
+          "Discover the scholarship programme",
+          "and its benefits!",
+          "DISCOVER"
+        ],
+        "added_total": 2,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-16-009",
+      "created": "2026-12-16T16:31:53+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "HANYANG WOMEN`S UNIVERSITY"
+        ],
+        "removed": [],
+        "added_total": 1,
+        "removed_total": 0
+      }
     }
   ]
 }
