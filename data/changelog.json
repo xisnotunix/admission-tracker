@@ -3881,6 +3881,90 @@
         "added_total": 1,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-17-001",
+      "created": "2026-12-17T12:08:30+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "12",
+          "30"
+        ],
+        "removed": [
+          "11",
+          "29"
+        ],
+        "added_total": 2,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-17-002",
+      "created": "2026-12-17T12:10:39+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Restrictive Early Action admission decisions will be released on the evening of Thursday, December 17 in the Applicant Portal.",
+          "Last Updated: December 16, 11:40am"
+        ],
+        "removed": [
+          "Restrictive Early Action admission decisions will be released no earlier than 7 PM EST on Thursday, December 17 in the Applicant Portal.",
+          "Last Updated: December 14, 12:00pm"
+        ],
+        "added_total": 2,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-17-003",
+      "created": "2026-12-17T12:10:39+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.exams",
+      "old": {
+        "value": "SAT или ACT обязательны."
+      },
+      "new": {
+        "value": "SAT или ACT (при их недоступности — результаты AP, IB, A-Level или национальных выпускных экзаменов)",
+        "quote": "SAT or ACT - Harvard requires the submission of standardized testing",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "SAT or ACT - Harvard requires the submission of standardized testing",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-17-004",
+      "created": "2026-12-17T12:10:39+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Common App + Harvard supplement, рекомендации, school report, тесты."
+      },
+      "new": {
+        "value": "Common Application с эссе и вопросами колледжа, отчет школы с транскриптом и письмом консультанта, 2 рекомендации учителей",
+        "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)",
+      "status": "pending",
+      "resolved": null
     }
   ]
 }
