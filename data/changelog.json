@@ -3965,6 +3965,171 @@
       "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)",
       "status": "pending",
       "resolved": null
+    },
+    {
+      "id": "2026-12-18-001",
+      "created": "2026-12-18T11:46:55+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "ОБЪЯВЛЯЕТСЯ ПРИЕМ ДОКУМЕНТОВ НА УЧАСТИЕ В ПРОГРАММЕ STIPENDIUM HUNGARICUM НА 2027/2028 УЧЕБНЫЙ ГОД",
+          "Скоро",
+          "Министерство науки, высшего образования и инноваций Кыргызской Республики объявляет о начале приема документов для участия граждан Кыргызской Республики в международной стипендиальной программе «Stipe",
+          "Страна:",
+          "Венгрия ·",
+          "Уровень:",
+          "Докторантура",
+          "Приём заявок:",
+          "18.12.2026 23:59 – 15.01.2027 00:00",
+          "(время Бишкека, UTC+6)",
+          "Подано заявок:",
+          "0"
+        ],
+        "removed": [
+          "ноябрь – декабрь",
+          "2024:",
+          "20.11 – 25.11",
+          ",",
+          "2024:",
+          "08.12 – 15.01",
+          "Последний конкурс",
+          "2024:",
+          "08.12 – 15.01",
+          "Последний конкурс",
+          "2024:",
+          "08.12 – 15.01"
+        ],
+        "added_total": 52,
+        "removed_total": 13
+      }
+    },
+    {
+      "id": "2026-12-18-002",
+      "created": "2026-12-18T11:50:58+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "CHANGWON NATIONAL UNIVERSITY",
+          "16",
+          "29",
+          "13"
+        ],
+        "removed": [
+          "13",
+          "28",
+          "12"
+        ],
+        "added_total": 4,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-18-003",
+      "created": "2026-12-18T11:54:03+00:00",
+      "kind": "page",
+      "program_id": "princeton",
+      "source_id": "princeton-dates",
+      "source_url": "https://admission.princeton.edu/apply/first-year-application-dates-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "A Message From our Office",
+          "— With limited exceptions, Princeton communicates with our applicants only through the admission status portal. Specifically, we do not send important notices regarding admission decisions or financia"
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-18-004",
+      "created": "2026-12-18T11:54:03+00:00",
+      "kind": "field",
+      "program_id": "princeton",
+      "source_id": "princeton-dates",
+      "source_url": "https://admission.princeton.edu/apply/first-year-application-dates-deadlines",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Common App + Princeton-specific Questions."
+      },
+      "new": {
+        "value": "Common Application с вопросами Принстона, проверенная письменная работа, школьный отчет, рекомендация консультанта, транскрипт, 2 отчета с оценкой учителей",
+        "quote": "Application with\nPrinceton-specific Questions\nDue\nGraded Written Paper\nDue\nSchool Report, School Counselor Letter and Transcript\nTeacher Evaluation Form 1\nTeacher Evaluation Form 2",
+        "source_url": "https://admission.princeton.edu/apply/first-year-application-dates-deadlines"
+      },
+      "quote": "Application with\nPrinceton-specific Questions\nDue\nGraded Written Paper\nDue\nSchool Report, School Counselor Letter and Transcript\nTeacher Evaluation Form 1\nTeacher Evaluation Form 2",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-18-005",
+      "created": "2026-12-18T11:54:37+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Please note:",
+          "The Admissions Office will close at 12 PM on Thursday, December 17, for a staff event."
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-18-006",
+      "created": "2026-12-18T11:54:37+00:00",
+      "kind": "field",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "field": "requirements.language",
+      "old": {
+        "value": "TOEFL/IELTS/Duolingo настоятельно рекомендуются неносителям; для RA — сдать до 31 января."
+      },
+      "new": {
+        "value": "Настоятельно рекомендуются экзамены на знание языка для неносителей английского",
+        "quote": "English proficiency exams\nare strongly recommended for certain non-native English speakers.",
+        "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+      },
+      "quote": "English proficiency exams\nare strongly recommended for certain non-native English speakers.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-18-007",
+      "created": "2026-12-18T11:54:37+00:00",
+      "kind": "field",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Собственная анкета MIT (не Common App): эссе, активности, 2 рекомендации, тесты."
+      },
+      "new": {
+        "value": "Два рекомендательных письма от учителей, отчет о средней школе (SSR) с транскриптом",
+        "quote": "Two teacher letters of recommendation\nSecondary School Report (SSR) with transcript",
+        "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+      },
+      "quote": "Two teacher letters of recommendation\nSecondary School Report (SSR) with transcript",
+      "status": "pending",
+      "resolved": null
     }
   ]
 }
