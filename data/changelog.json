@@ -4130,6 +4130,108 @@
       "quote": "Two teacher letters of recommendation\nSecondary School Report (SSR) with transcript",
       "status": "pending",
       "resolved": null
+    },
+    {
+      "id": "2026-12-19-001",
+      "created": "2026-12-19T11:14:45+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Идёт приём",
+          "Идёт приём",
+          "Идёт приём",
+          "идёт приём",
+          "идёт приём",
+          "идёт приём"
+        ],
+        "removed": [
+          "Скоро",
+          "Скоро",
+          "Скоро",
+          "скоро",
+          "скоро",
+          "скоро"
+        ],
+        "added_total": 6,
+        "removed_total": 6
+      }
+    },
+    {
+      "id": "2026-12-19-002",
+      "created": "2026-12-19T11:16:02+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "18",
+          "31",
+          "20",
+          "23",
+          "17"
+        ],
+        "removed": [
+          "16",
+          "29",
+          "19",
+          "21",
+          "16"
+        ],
+        "added_total": 5,
+        "removed_total": 5
+      }
+    },
+    {
+      "id": "2026-12-19-003",
+      "created": "2026-12-19T11:17:02+00:00",
+      "kind": "page",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [],
+        "removed": [
+          "Alert:",
+          "Early Action Admission Decisions",
+          "Restrictive Early Action admission decisions will be released on the evening of Thursday, December 17 in the Applicant Portal.",
+          "Last Updated: December 16, 11:40am",
+          "Close",
+          "Alert",
+          "Open Alert:",
+          "Early Action Admission Decisions"
+        ],
+        "added_total": 0,
+        "removed_total": 8
+      }
+    },
+    {
+      "id": "2026-12-19-004",
+      "created": "2026-12-19T11:19:06+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "sat-dates",
+      "source_url": "https://satsuite.collegeboard.org/sat/dates-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Most scores from the December 5th SAT are now available. Visit your online score report to learn more and access new Tailored Practice.",
+          "View your scores."
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
     }
   ]
 }
