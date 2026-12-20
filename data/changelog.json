@@ -4232,6 +4232,46 @@
         "added_total": 2,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-20-001",
+      "created": "2026-12-20T11:24:31+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.exams",
+      "old": {
+        "value": "SAT или ACT обязательны."
+      },
+      "new": {
+        "value": "SAT или ACT (при их недоступности — AP, IB, GCSE/A-Level или национальные выпускные экзамены)",
+        "quote": "SAT or ACT - In exceptional cases when those tests are not accessible, one of the following can meet the requirement:\nAP exam results\nIB Actual or Predicted Scores\nGCSE/A-Level Actual or Predicted Results",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "SAT or ACT - In exceptional cases when those tests are not accessible, one of the following can meet the requirement:\nAP exam results\nIB Actual or Predicted Scores\nGCSE/A-Level Actual or Predicted Results",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-20-002",
+      "created": "2026-12-20T11:24:31+00:00",
+      "kind": "field",
+      "program_id": "harvard",
+      "source_id": "harvard-firstyear",
+      "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Common App + Harvard supplement, рекомендации, school report, тесты."
+      },
+      "new": {
+        "value": "Common Application (эссе, список активностей, вопросы вуза), школьный отчет с транскриптом и письмом консультанта, 2 рекомендации учителей, промежуточный отчет (Midyear Report)",
+        "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)\nMidyear School Report (after your first semester grades)",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants"
+      },
+      "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)\nMidyear School Report (after your first semester grades)",
+      "status": "pending",
+      "resolved": null
     }
   ]
 }
