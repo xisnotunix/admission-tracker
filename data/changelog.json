@@ -4272,6 +4272,67 @@
       "quote": "School Report (which includes a counselor letter) and high school transcript\nTeacher Recommendations (2)\nMidyear School Report (after your first semester grades)",
       "status": "pending",
       "resolved": null
+    },
+    {
+      "id": "2026-12-21-001",
+      "created": "2026-12-21T13:51:11+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "20",
+          "33"
+        ],
+        "removed": [
+          "18",
+          "31"
+        ],
+        "added_total": 2,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-21-002",
+      "created": "2026-12-21T13:54:57+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "The Admissions Office and MIT Welcome Center will be closed for winter break from December 25 through January 1. We will reopen on Monday, January 4."
+        ],
+        "removed": [
+          "The Admissions Office will close at 12 PM on Thursday, December 17, for a staff event."
+        ],
+        "added_total": 1,
+        "removed_total": 1
+      }
+    },
+    {
+      "id": "2026-12-21-003",
+      "created": "2026-12-21T13:57:38+00:00",
+      "kind": "page",
+      "program_id": "mit",
+      "source_id": "mit-aid",
+      "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Office closure:",
+          "Student Financial Services will be closed for winter break from December 25 through January 1. We will reopen on Monday, January 4."
+        ],
+        "removed": [],
+        "added_total": 2,
+        "removed_total": 0
+      }
     }
   ]
 }
