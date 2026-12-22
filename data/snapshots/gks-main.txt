@@ -186,6 +186,9 @@ KOWORK Job Information
 Notice & News
 View more
 Notice
+개인정보 유출 안내 및 사과문 [Notice and Apology Regarding a Personal Information Breach]
+2026-12-22
+Notice
 무료 라이브 특강 안내「한국 유학 성공 가이드: GKS와 어학연수」[Live Special Free Online Lecture「Your Guide to Studying in Korea: GKS & Language Training」]
 2026-11-13
 Notice
@@ -197,9 +200,6 @@ Notice
 Notice
 2026년 한국유학 홍보 숏폼 영상 공모전 결과 발표 / 2026 Study in Korea Promotion Short-form Video Contest Announcement
 2026-10-08
-Notice
-2026 Seoul Global Job Fair [2026 서울 외국인 취업채용박람회]
-2026-10-07
 Online Inquiry
 FAQ
 Study Abroad Stories
@@ -255,7 +255,7 @@ View All Social Media
 Philippines
 PIKO and Hanpass Open the Office Doors at K-Career Connect 2026
 2026-12-05
-20
+24
 Thailand
 2026 태국 유학생 체육대회 개최
 2026-11-14

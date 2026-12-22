@@ -4333,6 +4333,88 @@
         "added_total": 2,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-22-001",
+      "created": "2026-12-22T13:12:36+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "18.12.2026 23:59 – 15.01.2027 23:59",
+          "18.12.2026 23:59 – 15.01.2027 23:59",
+          "18.12.2026 23:59 – 15.01.2027 23:59",
+          "1",
+          "Рейтинг"
+        ],
+        "removed": [
+          "18.12.2026 23:59 – 15.01.2027 00:00",
+          "18.12.2026 23:59 – 15.01.2027 00:00",
+          "18.12.2026 23:59 – 15.01.2027 00:00",
+          "0"
+        ],
+        "added_total": 5,
+        "removed_total": 4
+      }
+    },
+    {
+      "id": "2026-12-22-002",
+      "created": "2026-12-22T13:16:22+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-portal",
+      "source_url": "https://apply.stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Framework selection guide",
+          "Call for Applications - BA/BSc, MA/MSc",
+          "Call for Applications - Doctoral",
+          "Statement for Application",
+          "Privacy Notice",
+          "Documents for BA/MA/OTM applicants",
+          "Documents for Doctoral applicants",
+          "Only for art applicants",
+          "Dos and don'ts",
+          "Checklist",
+          "Medical certificate form",
+          "Operational Regulations"
+        ],
+        "removed": [],
+        "added_total": 15,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-22-003",
+      "created": "2026-12-22T13:18:28+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "개인정보 유출 안내 및 사과문 [Notice and Apology Regarding a Personal Information Breach]",
+          "2026-12-22",
+          "Notice",
+          "24"
+        ],
+        "removed": [
+          "Notice",
+          "2026 Seoul Global Job Fair [2026 서울 외국인 취업채용박람회]",
+          "2026-10-07",
+          "20"
+        ],
+        "added_total": 4,
+        "removed_total": 4
+      }
     }
   ]
 }
