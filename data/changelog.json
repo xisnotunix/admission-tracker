@@ -4415,6 +4415,141 @@
         "added_total": 4,
         "removed_total": 4
       }
+    },
+    {
+      "id": "2026-12-23-001",
+      "created": "2026-12-23T12:53:57+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "ОБЪЯВЛЯЕТСЯ ПРИЕМ ДОКУМЕНТОВ НА УЧАСТИЕ В ПРОГРАММЕ STIPENDIUM HUNGARICUM НА 2027/2028 УЧЕБНЫЙ ГОД",
+          "Идёт приём",
+          "Министерство науки, высшего образования и инноваций Кыргызской Республики объявляет о начале приема документов для участия граждан Кыргызской Республики в международной стипендиальной программе «Stipe",
+          "Страна:",
+          "Венгрия ·",
+          "Уровень:",
+          "Докторантура",
+          "Приём заявок:",
+          "18.12.2026 23:59 – 01.02.2027 23:59",
+          "(время Бишкека, UTC+6)",
+          "Подано заявок:",
+          "0"
+        ],
+        "removed": [
+          "ОБЪЯВЛЯЕТСЯ ПРИЕМ ДОКУМЕНТОВ НА УЧАСТИЕ В ПРОГРАММЕ STIPENDIUM HUNGARICUM НА 2027/2028 УЧЕБНЫЙ ГОД",
+          "Идёт приём",
+          "Министерство науки, высшего образования и инноваций Кыргызской Республики объявляет о начале приема документов для участия граждан Кыргызской Республики в международной стипендиальной программе «Stipe",
+          "Страна:",
+          "Венгрия ·",
+          "Уровень:",
+          "Докторантура",
+          "Приём заявок:",
+          "18.12.2026 23:59 – 15.01.2027 23:59",
+          "(время Бишкека, UTC+6)",
+          "Подано заявок:",
+          "0"
+        ],
+        "added_total": 42,
+        "removed_total": 42
+      }
+    },
+    {
+      "id": "2026-12-23-002",
+      "created": "2026-12-23T12:57:01+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Application Deadline Extended to 1 February 2027!",
+          "Application Deadline Extended to 1 February 2027!",
+          "More information"
+        ],
+        "removed": [],
+        "added_total": 3,
+        "removed_total": 0
+      }
+    },
+    {
+      "id": "2026-12-23-003",
+      "created": "2026-12-23T12:57:01+00:00",
+      "kind": "field",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "field": "deadline",
+      "old": {
+        "date": "2027-01-15",
+        "time": "14:00",
+        "timezone": "Europe/Budapest",
+        "status": "expected"
+      },
+      "new": {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "timezone_raw": null,
+        "quote": "Application Deadline Extended to 1 February 2027!",
+        "source_url": "https://stipendiumhungaricum.hu/"
+      },
+      "quote": "Application Deadline Extended to 1 February 2027!",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-23-004",
+      "created": "2026-12-23T12:58:30+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-portal",
+      "source_url": "https://apply.stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Annexes - Full degree programmes",
+          "Annexes - Partial programmes",
+          "Application Deadline Extended to 1 February 2027: Important Updates for Applicants",
+          "22 Dec 2026",
+          "Good news for future Stipendium Hungaricum applicants! The application deadline for the 2027/2028 academic year has been extended to 1 February 2027, 2 p.m. (",
+          "CET",
+          "), giving you more time to prepare and submit your application.",
+          "Read more..."
+        ],
+        "removed": [
+          "Stipendium Hungaricum Scholarship Programme",
+          "SH - Students at Risk Subprogramme",
+          "Study in Hungary website"
+        ],
+        "added_total": 8,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-23-005",
+      "created": "2026-12-23T13:00:53+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Catholic University of Pusan"
+        ],
+        "removed": [],
+        "added_total": 1,
+        "removed_total": 0
+      }
     }
   ]
 }
