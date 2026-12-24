@@ -4550,6 +4550,235 @@
         "added_total": 1,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-24-001",
+      "created": "2026-12-24T12:58:31+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "3",
+          "2",
+          "1",
+          "Рейтинг"
+        ],
+        "removed": [
+          "2",
+          "1",
+          "0"
+        ],
+        "added_total": 4,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-24-002",
+      "created": "2026-12-24T13:00:40+00:00",
+      "kind": "page",
+      "program_id": "stipendium-hungaricum",
+      "source_id": "sh-main",
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Redirecting...",
+          "Redirecting... If your browser does not redirect you automatically, please click the following link:",
+          "https://apply.stipendiumhungaricum.hu",
+          "."
+        ],
+        "removed": [
+          "Stipendium Hungaricum Scholarship",
+          "Application Deadline Extended to 1 February 2027!",
+          "Application Deadline Extended to 1 February 2027!",
+          "More information",
+          "Applications are now open for the 2027/28 Stipendium Hungaricum Scholarship Programme.",
+          "APPLY NOW",
+          "Stipendium Hungaricum Excellence Awards Gala 2026",
+          "EXPLORE",
+          "Already a scholarship holder?",
+          "Find practical information, documents,",
+          "and guidance for your stay in Hungary.",
+          "LET’S SEE"
+        ],
+        "added_total": 4,
+        "removed_total": 91
+      }
+    },
+    {
+      "id": "2026-12-24-003",
+      "created": "2026-12-24T13:05:54+00:00",
+      "kind": "page",
+      "program_id": "turkiye-burslari",
+      "source_id": "tb-announcement",
+      "source_url": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2027 Applicaiton Period",
+          "12/23/2026 1:01:05 PM"
+        ],
+        "removed": [
+          "Next News",
+          "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2026 Applicaiton Period",
+          "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2026 Applicaiton Period",
+          "1/29/2026 1:51:39 PM"
+        ],
+        "added_total": 2,
+        "removed_total": 4
+      }
+    },
+    {
+      "id": "2026-12-24-004",
+      "created": "2026-12-24T13:07:12+00:00",
+      "kind": "page",
+      "program_id": "turkiye-burslari",
+      "source_id": "tb-main",
+      "source_url": "https://turkiyeburslari.gov.tr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "Announcement",
+          "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2027 Applicaiton Period",
+          "The Türkiye Scholarships – IsDB Joint Scholarship Pr"
+        ],
+        "removed": [
+          "Announcement",
+          "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2026 Applicaiton Period",
+          "The Türkiye Scholarships – IsDB Joint Scholarship Pr"
+        ],
+        "added_total": 3,
+        "removed_total": 3
+      }
+    },
+    {
+      "id": "2026-12-24-005",
+      "created": "2026-12-24T13:09:24+00:00",
+      "kind": "field",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "field": "requirements.language",
+      "old": {
+        "value": "TOEFL/IELTS/Duolingo настоятельно рекомендуются неносителям; для RA — сдать до 31 января."
+      },
+      "new": {
+        "value": "Настоятельно рекомендуются для абитуриентов, для которых английский не является родным",
+        "quote": "English proficiency exams\nare strongly recommended for certain non-native English speakers.",
+        "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+      },
+      "quote": "English proficiency exams\nare strongly recommended for certain non-native English speakers.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-24-006",
+      "created": "2026-12-24T13:09:24+00:00",
+      "kind": "field",
+      "program_id": "mit",
+      "source_id": "mit-deadlines",
+      "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Собственная анкета MIT (не Common App): эссе, активности, 2 рекомендации, тесты."
+      },
+      "new": {
+        "value": "Транскрипты со всех оконченных школ/колледжей и школьный отчёт (SSR), два рекомендательных письма от учителей",
+        "quote": "Two teacher letters of recommendation\nSecondary School Report (SSR) with transcript",
+        "source_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+      },
+      "quote": "Two teacher letters of recommendation\nSecondary School Report (SSR) with transcript",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-24-007",
+      "created": "2026-12-24T13:09:47+00:00",
+      "kind": "field",
+      "program_id": "mit",
+      "source_id": "mit-aid",
+      "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements",
+      "field": "requirements.documents",
+      "old": {
+        "value": "Собственная анкета MIT (не Common App): эссе, активности, 2 рекомендации, тесты."
+      },
+      "new": {
+        "value": "CSS Profile и налоговые декларации родителей или документы о доходах через IDOC",
+        "quote": "To apply for financial aid, all students must submit the CSS Profile and parental tax returns or income documentation through IDOC by the following deadlines.",
+        "source_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requirements"
+      },
+      "quote": "To apply for financial aid, all students must submit the CSS Profile and parental tax returns or income documentation through IDOC by the following deadlines.",
+      "status": "pending",
+      "resolved": null
+    },
+    {
+      "id": "2026-12-24-008",
+      "created": "2026-12-24T13:09:56+00:00",
+      "kind": "page",
+      "program_id": "nyuad",
+      "source_id": "nyuad-dates",
+      "source_url": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/key-dates-and-deadlines.html",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "January 22",
+          "Financial Aid and Scholarships"
+        ],
+        "removed": [
+          "January 10"
+        ],
+        "added_total": 2,
+        "removed_total": 1
+      }
+    },
+    {
+      "id": "2026-12-24-009",
+      "created": "2026-12-24T13:11:20+00:00",
+      "kind": "page",
+      "program_id": "nyuad",
+      "source_id": "nyuad-aid",
+      "source_url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid.html",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "The CSS Profile application is currently disabled after a security incident impacting College Board products and is anticipated to reopen on January 15. The Early Decision II financial aid deadline ha",
+          "January 22"
+        ],
+        "removed": [
+          "The CSS Profile application is currently disabled after a security incident impacting College Board products. We anticipate the application will be restored in time for Early Decision II and Regular D",
+          "January 10"
+        ],
+        "added_total": 2,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-24-010",
+      "created": "2026-12-24T13:13:21+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "sat-dates",
+      "source_url": "https://satsuite.collegeboard.org/sat/dates-deadlines",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [],
+        "removed": [
+          "Most scores from the December 5th SAT are now available. Visit your online score report to learn more and access new Tailored Practice.",
+          "View your scores."
+        ],
+        "added_total": 0,
+        "removed_total": 2
+      }
     }
   ]
 }

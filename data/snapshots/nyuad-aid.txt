@@ -98,7 +98,7 @@ for important application and deadline information.
 Scholarship Opportunities
 Scholarships for Emirati students
 CSS Profile Temporarily Disabled
-The CSS Profile application is currently disabled after a security incident impacting College Board products. We anticipate the application will be restored in time for Early Decision II and Regular Decision applicants to meet the NYU financial aid deadlines. (updated 12/7/26)
+The CSS Profile application is currently disabled after a security incident impacting College Board products and is anticipated to reopen on January 15. The Early Decision II financial aid deadline has been extended to January 22 in order to accommodate this delay. (Updated 12/22/26)
 College Board Security Updates
 Financial Aid at NYU Abu Dhabi
 Scholarship for Emirati Students
@@ -155,7 +155,7 @@ noncustodial parents)
 Early Decision I
 November 10
 Early Decision II
-January 10
+January 22
 Regular Decision
 February 1
 Cost of Attendance
