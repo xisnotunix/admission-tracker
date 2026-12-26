@@ -4871,6 +4871,53 @@
         "added_total": 8,
         "removed_total": 0
       }
+    },
+    {
+      "id": "2026-12-26-001",
+      "created": "2026-12-26T12:08:34+00:00",
+      "kind": "page",
+      "program_id": null,
+      "source_id": "kg-ministry-contests",
+      "source_url": "https://student.edu.gov.kg/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "3",
+          "1",
+          "Рейтинг"
+        ],
+        "removed": [
+          "2",
+          "0"
+        ],
+        "added_total": 3,
+        "removed_total": 2
+      }
+    },
+    {
+      "id": "2026-12-26-002",
+      "created": "2026-12-26T12:14:55+00:00",
+      "kind": "page",
+      "program_id": "gks-undergraduate",
+      "source_id": "gks-main",
+      "source_url": "https://www.studyinkorea.go.kr/",
+      "status": "info",
+      "summary": "Текст страницы изменился",
+      "diff": {
+        "added": [
+          "26",
+          "34",
+          "31"
+        ],
+        "removed": [
+          "25",
+          "33",
+          "30"
+        ],
+        "added_total": 3,
+        "removed_total": 3
+      }
     }
   ]
 }
